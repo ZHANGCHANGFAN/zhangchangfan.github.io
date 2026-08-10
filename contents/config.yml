@@ -1,0 +1,28 @@
+title: Zhang Chanfan's Homepage
+page-top-title: Zhang Chanfan
+top-section-bg-text: Urban Renewal & Policy Simulation
+backgrounds:
+  - static/assets/background/background_0.jpg
+  - static/assets/background/background_1.jpg
+background-interval-ms: 7000
+background-overlay: 0.52
+copyright-text: '&copy; Zhang Chanfan 2023-2026. All Rights Reserved.'
+github-link:
+  text: Github
+  href: https://github.com/ZHANGCHANGFAN
+license-link:
+  text: License
+  href: https://github.com/ZHANGCHANGFAN/ZHANGCHANGFAN.github.io/blob/main/LICENSE
+sections:
+  - id: home
+    nav: HOME
+    title: Zhang Chanfan | 张昌帆
+    href: '#page-top' # Default to '#<id>' if not specified
+  - id: publications
+    nav: PUBLICATIONS
+    title: PUBLICATIONS
+    icon: bi-file-text-fill
+  - id: awards
+    nav: AWARDS
+    title: AWARDS
+    icon: bi-award-fill
